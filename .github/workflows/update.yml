@@ -12,14 +12,14 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: Get the current feed
         run: |
           mkdir out
           git fetch --depth 1 origin data && git archive FETCH_HEAD | tar -x -C out || echo "First run"
-      - name: Read new SEC filings and publish, three times
+      - name: Read new SEC filings and publish every few minutes until the next run is due
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -35,9 +35,10 @@ jobs:
             return $code
           }
           good=0
-          for pass in 1 2 3; do
-            if python3 update.py out && publish; then good=1; else echo "pass $pass failed"; fi
-            [ "$pass" = 3 ] || sleep 240
+          while true; do
+            if python3 update.py out && publish; then good=1; else echo "pass failed"; fi
+            [ "$SECONDS" -ge 2400 ] && break
+            sleep 300
           done
           gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/enable" || true
           [ "$good" = 1 ]
