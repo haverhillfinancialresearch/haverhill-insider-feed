@@ -1,0 +1,35 @@
+name: Update prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 10,12,14,18 * * 2-6"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: prices
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the current prices
+        run: |
+          mkdir out
+          git fetch --depth 1 origin prices && git archive FETCH_HEAD | tar -x -C out || echo "First run"
+      - name: Read the latest IEX file
+        run: gcc -O2 -o last_trades last_trades.c && python3 prices.py out
+      - name: Publish the prices
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          rm -rf .git
+          git init -q -b prices
+          git config user.name "haverhill-feed"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add prices.json
+          git commit -qm "Update prices"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" prices
+          gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/prices.yml/enable" || true
