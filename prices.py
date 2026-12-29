@@ -6,6 +6,7 @@ IEX Historical Data Terms of Use: https://www.iex.io/legal/hist-data-terms
 import datetime as dt, json, os, re, subprocess, sys, urllib.request
 
 UA = "Haverhill Financial Research research@haverhillfinancialresearch.com"
+SITE = "https://marketdata.iex.io"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"
 KEEP = 7  # days a price is kept when a stock did not trade on IEX
 
@@ -39,28 +40,17 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, "prices.json")
     old = json.load(open(path)) if os.path.exists(path) else {}
-    today = dt.datetime.now(dt.timezone.utc).date()
-    for n in range(0, 8):
-        day = (today - dt.timedelta(days=n)).isoformat()
-        if day <= old.get("date", ""):
-            print("already have the latest day:", old["date"])
-            return
-        try:
-            files = json.loads(get("https://iextrading.com/api/1.0/hist?date=" + day.replace("-", "")))
-        except Exception as e:
-            print(day, "no file:", e)
-            continue
-        files = [f for f in files if isinstance(f, dict) and f.get("feed") == "TOPS"] if isinstance(files, list) else []
-        if files:
-            break
-        print(day, "no file")
-    else:
-        sys.exit("No IEX file in the last week.")
-    f = files[-1]
-    print(day, f.get("feed"), f.get("version"), round(int(f.get("size", 0)) / 1e9, 2), "GB")
-    if not f["link"].startswith(("https://www.googleapis.com/", "https://storage.googleapis.com/", "https://iextrading.com/")):
-        sys.exit("Unexpected download address: " + f["link"][:80])
-    run = subprocess.run(["bash", "-c", 'set -o pipefail; curl -sSfL "$1" | gzip -dc | ./last_trades', "-", f["link"]],
+    links = sorted(set(re.findall(r"equities/pcaps/\d{4}/\d\d/(\d{8})_IEXTP1_TOPS([\d.]+)\.pcap\.gz", get(SITE + "/equities/pcaps/index.html"))))
+    if not links:
+        sys.exit("No TOPS files on the IEX download page.")
+    d, version = links[-1]
+    day = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+    if day <= old.get("date", ""):
+        print("already have the latest day:", old["date"])
+        return
+    link = f"{SITE}/equities/pcaps/{d[:4]}/{d[4:6]}/{d}_IEXTP1_TOPS{version}.pcap.gz"
+    print("reading", link)
+    run = subprocess.run(["bash", "-c", 'set -o pipefail; curl -sSfL "$1" | gzip -dc | ./last_trades', "-", link],
                          stdout=subprocess.PIPE, text=True, check=True)
     names = {}
     for v in json.loads(get("https://www.sec.gov/files/company_tickers.json")).values():
