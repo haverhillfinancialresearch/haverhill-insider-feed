@@ -125,6 +125,23 @@ def load(name, default):
         return default
 
 
+HIGH_PRICED = {"BRK-A", "NVR", "SEB", "AZO", "BKNG", "MKL", "WTM", "FCNCA", "TPL"}
+
+
+def clean(rows):
+    """Drops likely filing errors, a person's matching same-day buy and sell, and trades reported very late."""
+    def pair(r):
+        return r[3], r[4], r[6], r[7], r[9]
+
+    codes = {}
+    for r in rows:
+        codes.setdefault(pair(r), set()).add(r[0])
+    return [r for r in rows
+            if len(codes[pair(r)]) == 1
+            and (r[7] < 2500 or r[1] in HIGH_PRICED)
+            and 0 <= (dt.date.fromisoformat(r[10]) - dt.date.fromisoformat(r[9])).days <= 45]
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     today = dt.datetime.now(dt.timezone.utc).date()
@@ -175,7 +192,7 @@ def main():
     for r in sorted(trades, key=lambda r: r[11]):  # joint filings can report the same trade twice
         uniq.setdefault((r[0], r[3], r[6], r[7], r[9]), r)
     floor = {"P": 5000, "S": 100000}
-    trades = sorted((r for r in uniq.values() if r[6] * r[7] >= floor[r[0]]), key=lambda r: (r[10], r[9]), reverse=True)
+    trades = sorted((r for r in clean(uniq.values()) if r[6] * r[7] >= floor[r[0]]), key=lambda r: (r[10], r[9]), reverse=True)
 
     ev = {e[5]: e for e in old.get("events", []) if e[6] >= cut}
     for form, kind in (("8-K", "E"), ("SCHEDULE+13D", "K"), ("SCHEDULE+13G", "K")):
