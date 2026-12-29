@@ -1,0 +1,36 @@
+name: Update insider feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3-59/10 10-23 * * 1-5"
+    - cron: "3-59/10 0-4 * * 2-6"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: feed
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the current feed
+        run: |
+          mkdir out
+          git fetch --depth 1 origin data && git archive FETCH_HEAD | tar -x -C out || echo "First run"
+      - name: Read new SEC filings
+        run: python3 update.py out
+      - name: Publish the feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          rm -rf .git
+          git init -q -b data
+          git config user.name "haverhill-feed"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add feed.json seen.json
+          git commit -qm "Update feed"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+          gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/enable" || true
