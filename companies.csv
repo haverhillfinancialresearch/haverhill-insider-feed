@@ -1,0 +1,500 @@
+ticker,cik,sic,industry
+A,1090872,3826,Laboratory Analytical Instruments
+AAL,6201,4512,"Air Transportation, Scheduled"
+AAP,1158449,5531,Retail-Auto & Home Supply Stores
+AAPL,320193,3571,Electronic Computers
+ABBV,1551152,2834,Pharmaceutical Preparations
+ABC,1140859,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+ABT,1800,2834,Pharmaceutical Preparations
+ACN,1467373,7389,"Services-Business Services, NEC"
+ADBE,796343,7372,Services-Prepackaged Software
+ADI,6281,3674,Semiconductors & Related Devices
+ADM,7084,2070,Fats & Oils
+ADP,8670,7374,Services-Computer Processing & Data Preparation
+ADS,1101215,6141,Personal Credit Institutions
+ADSK,769397,7372,Services-Prepackaged Software
+AEE,1002910,4931,Electric & Other Services Combined
+AEP,4904,4911,Electric Services
+AES,874761,4991,Cogeneration Services & Small Power Producers
+AET,1122304,6324,Hospital & Medical Service Plans
+AFL,4977,6321,Accident & Health Insurance
+AGN,850693,2834,Pharmaceutical Preparations
+AIG,5272,6331,"Fire, Marine & Casualty Insurance"
+AIV,922864,6798,Real Estate Investment Trusts
+AIZ,1267238,6399,"Insurance Carriers, NEC"
+AJG,354190,6411,"Insurance Agents, Brokers & Service"
+AKAM,1086222,7389,"Services-Business Services, NEC"
+ALB,915913,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+ALGN,1097149,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+ALK,766421,4512,"Air Transportation, Scheduled"
+ALL,899051,6331,"Fire, Marine & Casualty Insurance"
+ALLE,1579241,7381,"Services-Detective, Guard & Armored Car Services"
+ALXN,899866,2834,Pharmaceutical Preparations
+AMAT,6951,3674,Semiconductors & Related Devices
+AMD,2488,3674,Semiconductors & Related Devices
+AME,1037868,3823,"Industrial Instruments For Measurement, Display, and Control"
+AMG,1004434,6282,Investment Advice
+AMGN,318154,2836,"Biological Products, (No Diagnostic Substances)"
+AMP,820027,6282,Investment Advice
+AMT,1053507,6798,Real Estate Investment Trusts
+AMZN,1018724,5961,Retail-Catalog & Mail-Order Houses
+ANDV,50104,2911,Petroleum Refining
+ANSS,1013462,7372,Services-Prepackaged Software
+ANTM,1156039,6324,Hospital & Medical Service Plans
+AON,315293,6411,"Insurance Agents, Brokers & Service"
+AOS,91142,3630,Household Appliances
+APA,6769,1311,Crude Petroleum & Natural Gas
+APC,773910,1311,Crude Petroleum & Natural Gas
+APD,2969,2810,Industrial Inorganic Chemicals
+APH,820313,3678,Electronic Connectors
+APTV,1521332,3714,Motor Vehicle Parts & Accessories
+ARE,1035443,6798,Real Estate Investment Trusts
+ARNC,4281,3350,Rolling Drawing & Extruding of  Nonferrous Metals
+ATVI,718877,7372,Services-Prepackaged Software
+AVB,915912,6798,Real Estate Investment Trusts
+AVGO,1649338,3674,Semiconductors & Related Devices
+AVY,8818,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+AWK,1410636,4941,Water Supply
+AXP,4962,6199,Finance Services
+AYI,1144215,3640,Electric Lighting & Wiring Equipment
+AZO,866787,5531,Retail-Auto & Home Supply Stores
+BA,12927,3721,Aircraft
+BAC,70858,6021,National Commercial Banks
+BAX,10456,3841,Surgical & Medical Instruments & Apparatus
+BBT,92230,6021,National Commercial Banks
+BBY,764478,5731,"Retail-Radio, Tv & Consumer Electronics Stores"
+BDX,10795,3841,Surgical & Medical Instruments & Apparatus
+BEN,38777,6282,Investment Advice
+BHF,1685040,6311,Life Insurance
+BHGE,1701605,3533,Oil & Gas Field Machinery & Equipment
+BIIB,875045,2836,"Biological Products, (No Diagnostic Substances)"
+BK,1390777,6022,State Commercial Banks
+BLK,1364742,6211,"Security Brokers, Dealers & Flotation Companies"
+BLL,9389,3411,Metal Cans
+BMY,14272,2834,Pharmaceutical Preparations
+BRK.B,1067983,6331,"Fire, Marine & Casualty Insurance"
+BSX,885725,3841,Surgical & Medical Instruments & Apparatus
+BWA,908255,3714,Motor Vehicle Parts & Accessories
+BXP,1037540,6798,Real Estate Investment Trusts
+C,831001,6021,National Commercial Banks
+CA,356028,7372,Services-Prepackaged Software
+CAG,23217,2000,Food and Kindred Products
+CAH,721371,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+CAT,18230,3531,Construction Machinery & Equip
+CB,20171,6331,"Fire, Marine & Casualty Insurance"
+CBG,1138118,6500,Real Estate
+CBOE,1374310,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+CCI,1051470,6798,Real Estate Investment Trusts
+CCL,815097,4400,Water Transportation
+CDNS,813672,7372,Services-Prepackaged Software
+CELG,816284,2834,Pharmaceutical Preparations
+CERN,804753,7373,Services-Computer Integrated Systems Design
+CF,1324404,2870,Agricultural Chemicals
+CFG,759944,6022,State Commercial Banks
+CHD,313927,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+CHK,895126,1311,Crude Petroleum & Natural Gas
+CHRW,1043277,4731,Arrangement of  Transportation of  Freight & Cargo
+CHTR,1091667,4841,Cable & Other Pay Television Services
+CI,701221,6324,Hospital & Medical Service Plans
+CINF,20286,6331,"Fire, Marine & Casualty Insurance"
+CL,21665,2844,"Perfumes, Cosmetics & Other Toilet Preparations"
+CLX,21076,2842,"Specialty Cleaning, Polishing and Sanitation Preparations"
+CMA,28412,6021,National Commercial Banks
+CMCSA,1166691,4841,Cable & Other Pay Television Services
+CME,1156375,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+CMG,1058090,5812,Retail-Eating  Places
+CMI,26172,3510,Engines & Turbines
+CMS,811156,4931,Electric & Other Services Combined
+CNC,1071739,6324,Hospital & Medical Service Plans
+CNP,1130310,4911,Electric Services
+COF,927628,6021,National Commercial Banks
+COG,858470,1311,Crude Petroleum & Natural Gas
+COL,1137411,3728,"Aircraft Parts & Auxiliary Equipment, NEC"
+COO,711404,3851,Ophthalmic Goods
+COP,1163165,2911,Petroleum Refining
+COST,909832,5331,Retail-Variety Stores
+COTY,1024305,2844,"Perfumes, Cosmetics & Other Toilet Preparations"
+CPB,16732,2000,Food and Kindred Products
+CRM,1108524,7372,Services-Prepackaged Software
+CSCO,858877,3576,Computer Communications Equipment
+CSRA,1646383,7373,Services-Computer Integrated Systems Design
+CSX,277948,4011,"Railroads, Line-Haul Operating"
+CTAS,723254,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+CTL,18926,4813,Telephone Communications (No Radiotelephone)
+CTSH,1058290,7371,Services-Computer Programming Services
+CTXS,877890,7372,Services-Prepackaged Software
+CVS,64803,5912,Retail-Drug Stores and Proprietary Stores
+CVX,93410,2911,Petroleum Refining
+CXO,1358071,1311,Crude Petroleum & Natural Gas
+D,715957,4911,Electric Services
+DAL,27904,4512,"Air Transportation, Scheduled"
+DE,315189,3523,Farm Machinery & Equipment
+DFS,1393612,6141,Personal Credit Institutions
+DG,29534,5331,Retail-Variety Stores
+DGX,1022079,8071,Services-Medical Laboratories
+DHI,882184,1531,Operative Builders
+DHR,313616,3823,"Industrial Instruments For Measurement, Display, and Control"
+DIS,1001039,7990,Services-Miscellaneous Amusement & Recreation
+DISCA,1437107,4841,Cable & Other Pay Television Services
+DISCK,1437107,4841,Cable & Other Pay Television Services
+DISH,1001082,4841,Cable & Other Pay Television Services
+DLR,1297996,6798,Real Estate Investment Trusts
+DLTR,935703,5331,Retail-Variety Stores
+DOV,29905,3530,"Construction, Mining & Materials Handling Machinery & Equip"
+DPS,1418135,2080,Beverages
+DRE,783280,6798,Real Estate Investment Trusts
+DRI,940944,5812,Retail-Eating  Places
+DTE,936340,4911,Electric Services
+DUK,1326160,4931,Electric & Other Services Combined
+DVA,927066,8090,"Services-Misc Health & Allied Services, NEC"
+DVN,1090012,1311,Crude Petroleum & Natural Gas
+DWDP,1666700,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+DXC,1688568,7374,Services-Computer Processing & Data Preparation
+EA,712515,7372,Services-Prepackaged Software
+EBAY,1065088,7389,"Services-Business Services, NEC"
+ECL,31462,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+ED,1047862,4931,Electric & Other Services Combined
+EFX,33185,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+EIX,827052,4911,Electric Services
+EL,1001250,2844,"Perfumes, Cosmetics & Other Toilet Preparations"
+EMN,915389,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+EMR,32604,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+EOG,821189,1311,Crude Petroleum & Natural Gas
+EQIX,1101239,6798,Real Estate Investment Trusts
+EQR,906107,6798,Real Estate Investment Trusts
+EQT,33213,1311,Crude Petroleum & Natural Gas
+ES,72741,4911,Electric Services
+ESRX,1532063,5912,Retail-Drug Stores and Proprietary Stores
+ESS,920522,6798,Real Estate Investment Trusts
+ETFC,1015780,6035,"Savings Institution, Federally Chartered"
+ETN,1551182,3590,Misc Industrial & Commercial Machinery & Equipment
+ETR,65984,4911,Electric Services
+EVHC,1578318,8062,"Services-General Medical & Surgical Hospitals, NEC"
+EW,1099800,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+EXC,1109357,4931,Electric & Other Services Combined
+EXPD,746515,4731,Arrangement of  Transportation of  Freight & Cargo
+EXPE,1324424,4700,Transportation Services
+EXR,1289490,6798,Real Estate Investment Trusts
+F,37996,3711,Motor Vehicles & Passenger Car Bodies
+FAST,815556,5200,"Retail-Building Materials, Hardware, Garden Supply"
+FB,1326801,7370,"Services-Computer Programming, Data Processing, Etc."
+FBHS,1519751,2430,"Millwood, Veneer, Plywood, & Structural Wood Members"
+FCX,831259,1000,Metal Mining
+FDX,1048911,4513,Air Courier Services
+FE,1031296,4911,Electric Services
+FFIV,1048695,3576,Computer Communications Equipment
+FIS,1136893,7389,"Services-Business Services, NEC"
+FISV,798354,7389,"Services-Business Services, NEC"
+FITB,35527,6022,State Commercial Banks
+FL,850209,5661,Retail-Shoe Stores
+FLIR,354908,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+FLR,1124198,1600,Heavy Construction Other Than Bldg Const - Contractors
+FLS,30625,3561,Pumps & Pumping Equipment
+FMC,37785,2800,Chemicals & Allied Products
+FOX,1308161,4841,Cable & Other Pay Television Services
+FRT,34903,6798,Real Estate Investment Trusts
+FTI,1135152,3533,Oil & Gas Field Machinery & Equipment
+FTV,1659166,3823,"Industrial Instruments For Measurement, Display, and Control"
+GD,40533,3730,Ship & Boat Building & Repairing
+GE,40545,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+GGP,1496048,6798,Real Estate Investment Trusts
+GILD,882095,2836,"Biological Products, (No Diagnostic Substances)"
+GIS,40704,2040,Grain Mill Products
+GLW,24741,3357,Drawing & Insulating of  Nonferrous Wire
+GM,1467858,3711,Motor Vehicles & Passenger Car Bodies
+GOOG,1288776,7370,"Services-Computer Programming, Data Processing, Etc."
+GOOGL,1652044,7370,"Services-Computer Programming, Data Processing, Etc."
+GPC,40987,5013,Wholesale-Motor Vehicle Supplies & New Parts
+GPN,1123360,7389,"Services-Business Services, NEC"
+GPS,39911,5651,Retail-Family Clothing Stores
+GRMN,1121788,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+GS,886982,6211,"Security Brokers, Dealers & Flotation Companies"
+GT,42582,3011,Tires & Inner Tubes
+GWW,277135,5000,Wholesale-Durable Goods
+HAL,45012,1389,"Oil & Gas Field Services, NEC"
+HAS,46080,3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)"
+HBAN,49196,6021,National Commercial Banks
+HBI,1359841,5600,Retail-Apparel & Accessory Stores
+HCA,860730,8062,"Services-General Medical & Surgical Hospitals, NEC"
+HCN,766704,6798,Real Estate Investment Trusts
+HCP,765880,6798,Real Estate Investment Trusts
+HD,354950,5211,Retail-Lumber & Other Building Materials Dealers
+HES,4447,2911,Petroleum Refining
+HIG,874766,6331,"Fire, Marine & Casualty Insurance"
+HII,1501585,3730,Ship & Boat Building & Repairing
+HLT,1585689,7011,Hotels & Motels
+HOG,793952,3751,"Motorcycles, Bicycles & Parts"
+HOLX,859737,3844,X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+HON,773840,3724,Aircraft Engines & Engine Parts
+HP,46765,1381,Drilling Oil & Gas Wells
+HPE,1645590,3570,Computer & office Equipment
+HPQ,47217,3570,Computer & office Equipment
+HRB,12659,7200,Services-Personal Services
+HRL,48465,2011,Meat Packing Plants
+HRS,202058,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+HSIC,1000228,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies"
+HST,1070750,6798,Real Estate Investment Trusts
+HSY,47111,2060,Sugar & Confectionery Products
+HUM,49071,6324,Hospital & Medical Service Plans
+IBM,51143,3570,Computer & office Equipment
+ICE,1571949,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+IDXX,874716,2835,In Vitro & In Vivo Diagnostic Substances
+IFF,51253,2860,Industrial Organic Chemicals
+ILMN,1110803,3826,Laboratory Analytical Instruments
+INCY,879169,8731,Services-Commercial Physical & Biological Research
+INFO,1598014,7370,"Services-Computer Programming, Data Processing, Etc."
+INTC,50863,3674,Semiconductors & Related Devices
+INTU,896878,7372,Services-Prepackaged Software
+IP,51434,2621,Paper Mills
+IPG,51644,7311,Services-Advertising Agencies
+IQV,1478242,8731,Services-Commercial Physical & Biological Research
+IR,1466258,3822,Auto Controls For Regulating Residential & Comml Environments
+IRM,1020569,6798,Real Estate Investment Trusts
+ISRG,1035267,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+IT,749251,8741,Services-Management Services
+ITW,49826,3560,General Industrial Machinery & Equipment
+IVZ,914208,6282,Investment Advice
+JBHT,728535,4213,Trucking (No Local)
+JCI,53669,7380,Services-Miscellaneous Business Services
+JEC,52988,1600,Heavy Construction Other Than Bldg Const - Contractors
+JNJ,200406,2834,Pharmaceutical Preparations
+JNPR,1043604,3576,Computer Communications Equipment
+JPM,19617,6021,National Commercial Banks
+JWN,72333,5651,Retail-Family Clothing Stores
+K,55067,2040,Grain Mill Products
+KEY,91576,6021,National Commercial Banks
+KHC,1637459,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+KIM,879101,6798,Real Estate Investment Trusts
+KLAC,319201,3827,Optical Instruments & Lenses
+KMB,55785,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+KMI,1506307,4922,Natural Gas Transmission
+KMX,1170010,5500,Retail-Auto Dealers & Gasoline Stations
+KO,21344,2080,Beverages
+KORS,1530721,3100,Leather & Leather Products
+KR,56873,5411,Retail-Grocery Stores
+KSS,885639,5311,Retail-Department Stores
+KSU,54480,4011,"Railroads, Line-Haul Operating"
+L,60086,6331,"Fire, Marine & Casualty Insurance"
+LB,701985,5990,"Retail-Retail Stores, NEC"
+LEG,58492,2510,Household Furniture
+LH,920148,8071,Services-Medical Laboratories
+LKQ,1065696,5010,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies
+LLL,1056239,3663,Radio & Tv Broadcasting & Communications Equipment
+LLY,59478,2834,Pharmaceutical Preparations
+LMT,936468,3760,Guided Missiles & Space Vehicles & Parts
+LNC,59558,6311,Life Insurance
+LNT,352541,4931,Electric & Other Services Combined
+LOW,60667,5211,Retail-Lumber & Other Building Materials Dealers
+LRCX,707549,3559,"Special Industry Machinery, NEC"
+LUK,96223,6211,"Security Brokers, Dealers & Flotation Companies"
+LUV,92380,4512,"Air Transportation, Scheduled"
+LYB,1489393,2860,Industrial Organic Chemicals
+M,794367,5311,Retail-Department Stores
+MA,1141391,7389,"Services-Business Services, NEC"
+MAA,912595,6798,Real Estate Investment Trusts
+MAC,912242,6798,Real Estate Investment Trusts
+MAR,1048286,7011,Hotels & Motels
+MAS,62996,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures"
+MAT,63276,3942,Dolls & Stuffed Toys
+MCD,63908,5812,Retail-Eating  Places
+MCHP,827054,3674,Semiconductors & Related Devices
+MCK,927653,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+MCO,1059556,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+MDLZ,1103982,2000,Food and Kindred Products
+MDT,1613103,3845,Electromedical & Electrotherapeutic Apparatus
+MET,1099219,6311,Life Insurance
+MGM,789570,7011,Hotels & Motels
+MHK,851968,2273,Carpets & Rugs
+MKC,63754,2090,Miscellaneous Food Preparations & Kindred Products
+MLM,916076,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+MMC,62709,6411,"Insurance Agents, Brokers & Service"
+MMM,66740,3841,Surgical & Medical Instruments & Apparatus
+MNST,865752,2086,Bottled & Canned Soft Drinks & Carbonated Waters
+MO,764180,2111,Cigarettes
+MON,1110783,2870,Agricultural Chemicals
+MOS,1285785,2870,Agricultural Chemicals
+MPC,1510295,2911,Petroleum Refining
+MRK,310158,2834,Pharmaceutical Preparations
+MRO,101778,1311,Crude Petroleum & Natural Gas
+MS,895421,6211,"Security Brokers, Dealers & Flotation Companies"
+MSFT,789019,7372,Services-Prepackaged Software
+MSI,68505,3663,Radio & Tv Broadcasting & Communications Equipment
+MTB,36270,6022,State Commercial Banks
+MTD,1037646,3826,Laboratory Analytical Instruments
+MU,723125,3674,Semiconductors & Related Devices
+MYL,69499,2834,Pharmaceutical Preparations
+NAVI,1593538,6211,"Security Brokers, Dealers & Flotation Companies"
+NBL,72207,1311,Crude Petroleum & Natural Gas
+NCLH,1513761,4400,Water Transportation
+NDAQ,1120193,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+NEE,753308,4911,Electric Services
+NEM,1164727,1040,Gold and Silver Ores
+NFLX,1065280,7841,Services-Video Tape Rental
+NFX,912750,1311,Crude Petroleum & Natural Gas
+NI,1111711,4931,Electric & Other Services Combined
+NKE,320187,3021,Rubber & Plastics Footwear
+NLSN,1492633,7389,"Services-Business Services, NEC"
+NOC,1133421,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+NOV,1021860,3533,Oil & Gas Field Machinery & Equipment
+NRG,1013871,4911,Electric Services
+NSC,702165,4011,"Railroads, Line-Haul Operating"
+NTAP,1002047,3572,Computer Storage Devices
+NTRS,73124,6022,State Commercial Banks
+NUE,73309,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+NVDA,1045810,3674,Semiconductors & Related Devices
+NWL,814453,3089,"Plastics Products, NEC"
+NWS,1564708,2711,Newspapers: Publishing or  Publishing & Printing
+O,726728,6798,Real Estate Investment Trusts
+OKE,1039684,4923,Natural Gas Transmisison & Distribution
+OMC,29989,7311,Services-Advertising Agencies
+ORCL,1341439,7372,Services-Prepackaged Software
+ORLY,898173,5531,Retail-Auto & Home Supply Stores
+OXY,797468,1311,Crude Petroleum & Natural Gas
+PAYX,723531,8700,"Services-Engineering, Accounting, Research, Management"
+PBCT,1378946,6035,"Savings Institution, Federally Chartered"
+PCAR,75362,3711,Motor Vehicles & Passenger Car Bodies
+PCG,1004980,4931,Electric & Other Services Combined
+PCLN,1075531,4700,Transportation Services
+PDCO,891024,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies"
+PEG,788784,4931,Electric & Other Services Combined
+PEP,77476,2080,Beverages
+PFE,78003,2834,Pharmaceutical Preparations
+PFG,1126328,6321,Accident & Health Insurance
+PG,80424,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+PGR,80661,6331,"Fire, Marine & Casualty Insurance"
+PH,76334,3490,Miscellaneous Fabricated Metal Products
+PHM,822416,1531,Operative Builders
+PKG,75677,2650,Paperboard Containers & Boxes
+PKI,31791,3826,Laboratory Analytical Instruments
+PLD,1045609,6798,Real Estate Investment Trusts
+PM,1413329,2111,Cigarettes
+PNC,713676,6021,National Commercial Banks
+PNR,77360,3550,Special Industry Machinery (No Metalworking Machinery)
+PNW,764622,4911,Electric Services
+PPG,79879,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+PPL,922224,4911,Electric Services
+PRGO,1585364,2834,Pharmaceutical Preparations
+PRU,1137774,6311,Life Insurance
+PSA,1393311,6798,Real Estate Investment Trusts
+PSX,1534701,2911,Petroleum Refining
+PVH,78239,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+PWR,1050915,1731,Electrical Work
+PX,884905,2810,Industrial Inorganic Chemicals
+PXD,1038357,1311,Crude Petroleum & Natural Gas
+PYPL,1633917,7389,"Services-Business Services, NEC"
+QCOM,804328,3663,Radio & Tv Broadcasting & Communications Equipment
+QRVO,1604778,3674,Semiconductors & Related Devices
+RCL,884887,4400,Water Transportation
+RE,1095073,6331,"Fire, Marine & Casualty Insurance"
+REG,910606,6798,Real Estate Investment Trusts
+REGN,872589,2834,Pharmaceutical Preparations
+RF,1281761,6021,National Commercial Banks
+RHI,315213,7363,Services-Help Supply Services
+RHT,1087423,7370,"Services-Computer Programming, Data Processing, Etc."
+RJF,720005,6211,"Security Brokers, Dealers & Flotation Companies"
+RL,1037038,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+RMD,943819,3841,Surgical & Medical Instruments & Apparatus
+ROK,1024478,3829,"Measuring & Controlling Devices, NEC"
+ROP,882835,3823,"Industrial Instruments For Measurement, Display, and Control"
+ROST,745732,5651,Retail-Family Clothing Stores
+RRC,315852,1311,Crude Petroleum & Natural Gas
+RSG,1060391,4953,Refuse Systems
+RTN,1047122,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+SBAC,1034054,6798,Real Estate Investment Trusts
+SBUX,829224,5810,Retail-Eating & Drinking Places
+SCG,754737,4931,Electric & Other Services Combined
+SCHW,316709,6211,"Security Brokers, Dealers & Flotation Companies"
+SEE,1012100,2820,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)"
+SHW,89800,5200,"Retail-Building Materials, Hardware, Garden Supply"
+SIG,832988,5944,Retail-Jewelry Stores
+SJM,91419,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies"
+SLB,87347,1389,"Oil & Gas Field Services, NEC"
+SLG,1040971,6798,Real Estate Investment Trusts
+SNA,91440,3420,"Cutlery, Handtools & General Hardware"
+SNI,1430602,4841,Cable & Other Pay Television Services
+SNPS,883241,7372,Services-Prepackaged Software
+SO,92122,4911,Electric Services
+SPG,1063761,6798,Real Estate Investment Trusts
+SPGI,64040,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+SRCL,861878,4955,Hazardous Waste Management
+SRE,1032208,4932,Gas & Other Services Combined
+STI,750556,6021,National Commercial Banks
+STT,93751,6022,State Commercial Banks
+STX,1137789,3572,Computer Storage Devices
+STZ,16918,2080,Beverages
+SWK,93556,3420,"Cutlery, Handtools & General Hardware"
+SWKS,4127,3674,Semiconductors & Related Devices
+SYF,1601712,6199,Finance Services
+SYK,310764,3841,Surgical & Medical Instruments & Apparatus
+SYMC,849399,7372,Services-Prepackaged Software
+SYY,96021,5140,Wholesale-Groceries & Related Products
+T,732717,4813,Telephone Communications (No Radiotelephone)
+TAP,24545,2082,Malt Beverages
+TDG,1260221,3728,"Aircraft Parts & Auxiliary Equipment, NEC"
+TEL,1385157,5065,"Wholesale-Electronic Parts & Equipment, NEC"
+TGT,27419,5331,Retail-Variety Stores
+TIF,98246,5944,Retail-Jewelry Stores
+TJX,109198,5651,Retail-Family Clothing Stores
+TMK,320335,6311,Life Insurance
+TMO,97745,3829,"Measuring & Controlling Devices, NEC"
+TPR,1116132,3100,Leather & Leather Products
+TRIP,1526520,7370,"Services-Computer Programming, Data Processing, Etc."
+TROW,1113169,6282,Investment Advice
+TRV,86312,6331,"Fire, Marine & Casualty Insurance"
+TSCO,916365,5200,"Retail-Building Materials, Hardware, Garden Supply"
+TSN,100493,2015,Poultry Slaughtering and Processing
+TSS,721683,7389,"Services-Business Services, NEC"
+TWX,1105705,4841,Cable & Other Pay Television Services
+TXN,97476,3674,Semiconductors & Related Devices
+TXT,217346,3720,Aircraft & Parts
+UA,1336917,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+UAA,1336917,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+UAL,100517,4512,"Air Transportation, Scheduled"
+UDR,74208,6798,Real Estate Investment Trusts
+UHS,352915,8062,"Services-General Medical & Surgical Hospitals, NEC"
+ULTA,1403568,5990,"Retail-Retail Stores, NEC"
+UNH,731766,6324,Hospital & Medical Service Plans
+UNM,5513,6321,Accident & Health Insurance
+UNP,100885,4011,"Railroads, Line-Haul Operating"
+UPS,1090727,4210,Trucking & Courier Services (No Air)
+URI,1067701,7359,"Services-Equipment Rental & Leasing, NEC"
+USB,36104,6021,National Commercial Banks
+UTX,101829,3724,Aircraft Engines & Engine Parts
+V,1403161,7389,"Services-Business Services, NEC"
+VAR,203527,3845,Electromedical & Electrotherapeutic Apparatus
+VFC,103379,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+VLO,1035002,2911,Petroleum Refining
+VMC,1396009,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+VNO,899689,6798,Real Estate Investment Trusts
+VRSK,1442145,7374,Services-Computer Processing & Data Preparation
+VRSN,1014473,7371,Services-Computer Programming Services
+VRTX,875320,2834,Pharmaceutical Preparations
+VTR,740260,6798,Real Estate Investment Trusts
+VZ,732712,4813,Telephone Communications (No Radiotelephone)
+WAT,1000697,3826,Laboratory Analytical Instruments
+WBA,1618921,5912,Retail-Drug Stores and Proprietary Stores
+WDC,106040,3572,Computer Storage Devices
+WEC,783325,4931,Electric & Other Services Combined
+WFC,72971,6021,National Commercial Banks
+WHR,106640,3630,Household Appliances
+WLTW,1140536,6411,"Insurance Agents, Brokers & Service"
+WM,823768,4953,Refuse Systems
+WMB,107263,4922,Natural Gas Transmission
+WMT,104169,5331,Retail-Variety Stores
+WRK,1636023,2650,Paperboard Containers & Boxes
+WU,1365135,7389,"Services-Business Services, NEC"
+WY,106535,6798,Real Estate Investment Trusts
+WYN,1361658,7011,Hotels & Motels
+WYNN,1174922,7011,Hotels & Motels
+XEC,1168054,1311,Crude Petroleum & Natural Gas
+XEL,72903,4931,Electric & Other Services Combined
+XL,875159,6331,"Fire, Marine & Casualty Insurance"
+XLNX,743988,3674,Semiconductors & Related Devices
+XOM,34088,2911,Petroleum Refining
+XRAY,818479,3843,Dental Equipment & Supplies
+XRX,108772,3577,"Computer Peripheral Equipment, NEC"
+XYL,1524472,3561,Pumps & Pumping Equipment
+YUM,1041061,5812,Retail-Eating  Places
+ZBH,1136869,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+ZION,109380,6021,National Commercial Banks
+ZTS,1555280,2834,Pharmaceutical Preparations
