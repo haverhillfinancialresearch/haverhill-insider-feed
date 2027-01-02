@@ -32,7 +32,7 @@ tr:first-child td{border-top:0}
 .tape:hover .belt{animation-play-state:paused}
 @keyframes belt{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .ti{display:inline-flex;align-items:center;gap:7px;padding:0 18px;font-size:13px;border-right:1px solid var(--edge)}
-.ti img{width:16px;height:16px;border-radius:50%;background:#fff}
+.ti img{width:16px;height:16px;border-radius:50%;background:#1E2421;object-fit:contain}
 .ti b{font-weight:500;color:var(--ink)}
 .tp{color:var(--ink)}
 body.tapemode{overflow:hidden}
@@ -88,6 +88,7 @@ body.tapemode{overflow:hidden}
     parent !== window && parent.postMessage({haverhillQuoteHeight: document.body.scrollHeight}, "*");
   }
 
+  if (isTape) { card.className = "tape"; card.innerHTML = ""; document.body.classList.add("tapemode"); }
   if (window.__PRICES) render(window.__PRICES);
   else fetch(SRC, {cache: "no-cache"}).then(r => r.json()).then(render)
     .catch(() => { card.innerHTML = '<div class="foot">Prices unavailable right now.</div>'; });
