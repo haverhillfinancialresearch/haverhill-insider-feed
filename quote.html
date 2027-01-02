@@ -48,11 +48,11 @@ tr:first-child td{border-top:0}
     const rows = tickers.map(t => ({t, r: d.p[t], c: (d.c || {})[t]})).filter(x => x.r);
     if (!rows.length) { card.innerHTML = '<div class="foot">Prices unavailable.</div>'; return; }
     const asof = day(d.date);
-    const foot = `Last trade, ${esc(asof)} close · Data provided for free by IEX`;
+    const foot = `Prices as of ${esc(asof)} close`;
     if (layout === "line") {
       const {t, r, c} = rows[0];
       const stale = r[2] ? ` (${esc(day(r[2]))})` : "";
-      card.innerHTML = `<div class="line"><span class="sym">${esc(t)}</span><span class="px">${money(r[0])}</span><span class="ch">${r[2] ? "" : change(c)}</span><span class="when">${esc(asof)} close${stale}</span></div><div class="foot">Data provided for free by IEX</div>`;
+      card.innerHTML = `<div class="line"><span class="sym">${esc(t)}</span><span class="px">${money(r[0])}</span><span class="ch">${r[2] ? "" : change(c)}</span><span class="when">${esc(asof)} close${stale}</span></div>`;
     } else {
       card.innerHTML = (title ? `<div class="title">${esc(title)}</div>` : "") +
         "<table>" + rows.map(({t, r, c}) =>
