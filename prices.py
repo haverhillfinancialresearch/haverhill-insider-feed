@@ -33,7 +33,13 @@ def build(day, lines, old, names):
         t, px = line.split()
         if re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", t) and not re.fullmatch(r"Z[VWX]ZZT|ZTEST.*|ZTST.*|ZEXIT|ZIEXT|ZXIET|CBO|CBX", t):
             p[t] = [round(float(px), 4 if float(px) < 1 else 2), names.get(t, "")]
-    return {"date": day, "p": dict(sorted(p.items()))}
+    c = {}
+    prev = old.get("p", {})
+    for t, r in p.items():
+        q = prev.get(t)
+        if len(r) == 2 and q and q[0]:
+            c[t] = round((r[0] / q[0] - 1) * 100, 2)
+    return {"date": day, "prev": old.get("date", ""), "p": dict(sorted(p.items())), "c": dict(sorted(c.items()))}
 
 
 def main():

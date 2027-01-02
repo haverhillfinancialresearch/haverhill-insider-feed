@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haverhill prices</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Haverhill closing-price block. Use: quote.html?t=PYPL,V,MA&title=PayPal%20and%20peers  (add &layout=line for one ticker in a single row) */
+:root{--bg:#131715;--edge:#232A26;--ink:#E9EFEC;--soft:#8C9A93;--mint:#98F5C8;--down:#F08A7E}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent;color:var(--ink);font:14px/1.4 Inter,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.card{background:var(--bg);border:1px solid var(--edge);border-radius:12px;padding:14px 18px 12px}
+.title{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:15px;color:var(--mint);margin-bottom:8px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:7px 0;border-top:1px solid var(--edge);vertical-align:baseline}
+tr:first-child td{border-top:0}
+.sym{font-weight:600;letter-spacing:.02em;width:64px;min-width:64px;padding-right:10px}
+.name{color:var(--soft);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:0;width:100%;padding-right:12px}
+.px{text-align:right;font-weight:500;white-space:nowrap;padding-left:12px}
+.ch{text-align:right;white-space:nowrap;width:92px;padding-left:16px;font-weight:500}
+.up{color:var(--mint)}.dn{color:var(--down)}.flat{color:var(--soft)}
+.foot{color:var(--soft);font-size:11.5px;margin-top:8px}
+.line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.line .sym{width:auto;min-width:0;padding:0;font-size:15px}.line .px{font-size:22px;padding:0}.line .ch{width:auto;padding:0}
+.line .when{color:var(--soft);font-size:12.5px;margin-left:auto}
+@media(max-width:420px){.name{display:none}.card{padding:12px 14px 10px}}
+</style>
+</head>
+<body>
+<div class="card" id="card"><div class="foot">Loading prices…</div></div>
+<script>
+{
+  const SRC = "https://raw.githubusercontent.com/haverhillfinancialresearch/haverhill-insider-feed/prices/prices.json";
+  const q = new URLSearchParams(location.search);
+  const tickers = (q.get("t") || "").toUpperCase().split(",").map(s => s.trim()).filter(Boolean).slice(0, 12);
+  const title = q.get("title") || "";
+  const layout = q.get("layout") || (tickers.length === 1 ? "line" : "table");
+  const card = document.getElementById("card");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric"});
+  const money = v => "$" + v.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: v < 1 ? 4 : 2});
+  const change = c => c == null ? '<span class="flat">–</span>'
+    : `<span class="${c > 0 ? "up" : c < 0 ? "dn" : "flat"}">${c > 0 ? "▲" : c < 0 ? "▼" : ""} ${Math.abs(c).toFixed(2)}%</span>`;
+
+  function render(d) {
+    const rows = tickers.map(t => ({t, r: d.p[t], c: (d.c || {})[t]})).filter(x => x.r);
+    if (!rows.length) { card.innerHTML = '<div class="foot">Prices unavailable.</div>'; return; }
+    const asof = day(d.date);
+    const foot = `Last trade, ${esc(asof)} close · Data provided for free by IEX`;
+    if (layout === "line") {
+      const {t, r, c} = rows[0];
+      const stale = r[2] ? ` (${esc(day(r[2]))})` : "";
+      card.innerHTML = `<div class="line"><span class="sym">${esc(t)}</span><span class="px">${money(r[0])}</span><span class="ch">${r[2] ? "" : change(c)}</span><span class="when">${esc(asof)} close${stale}</span></div><div class="foot">Data provided for free by IEX</div>`;
+    } else {
+      card.innerHTML = (title ? `<div class="title">${esc(title)}</div>` : "") +
+        "<table>" + rows.map(({t, r, c}) =>
+          `<tr><td class="sym">${esc(t)}</td><td class="name">${esc(r[1] || "")}</td><td class="px">${money(r[0])}</td><td class="ch">${r[2] ? '<span class="flat">' + esc(day(r[2])) + "</span>" : change(c)}</td></tr>`
+        ).join("") + `</table><div class="foot">${foot}</div>`;
+    }
+    parent !== window && parent.postMessage({haverhillQuoteHeight: document.body.scrollHeight}, "*");
+  }
+
+  if (window.__PRICES) render(window.__PRICES);
+  else fetch(SRC, {cache: "no-cache"}).then(r => r.json()).then(render)
+    .catch(() => { card.innerHTML = '<div class="foot">Prices unavailable right now.</div>'; });
+}
+</script>
+</body>
+</html>
