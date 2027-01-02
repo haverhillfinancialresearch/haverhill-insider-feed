@@ -1,0 +1,26 @@
+name: Collect rules test data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rules-test
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect SEC filings and insider buys
+        run: python3 -u rules_test_data.py out
+      - name: Save the results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b rules-test
+          git config user.name "haverhill-feed"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add events.csv insider.csv companies.csv
+          git commit -qm "Rules test data"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" rules-test
