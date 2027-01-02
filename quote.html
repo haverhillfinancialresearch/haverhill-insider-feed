@@ -25,6 +25,18 @@ tr:first-child td{border-top:0}
 .line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
 .line .sym{width:auto;min-width:0;padding:0;font-size:15px}.line .px{font-size:22px;padding:0}.line .ch{width:auto;padding:0}
 .line .when{color:var(--soft);font-size:12.5px;margin-left:auto}
+.tape{display:flex;align-items:center;height:46px;background:transparent;border:0;border-radius:0;padding:0;overflow:hidden;font-variant-numeric:tabular-nums}
+.asof{flex:none;color:var(--soft);font-size:11.5px;padding:0 14px 0 16px;border-right:1px solid var(--edge);white-space:nowrap}
+.track{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.belt{display:inline-flex;white-space:nowrap;animation:belt linear infinite}
+.tape:hover .belt{animation-play-state:paused}
+@keyframes belt{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ti{display:inline-flex;align-items:center;gap:7px;padding:0 18px;font-size:13px;border-right:1px solid var(--edge)}
+.ti img{width:16px;height:16px;border-radius:50%;background:#fff}
+.ti b{font-weight:500;color:var(--ink)}
+.tp{color:var(--ink)}
+body.tapemode{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.belt{animation:none}}
 @media(max-width:420px){.name{display:none}.card{padding:12px 14px 10px}}
 </style>
 </head>
@@ -34,7 +46,11 @@ tr:first-child td{border-top:0}
 {
   const SRC = "https://raw.githubusercontent.com/haverhillfinancialresearch/haverhill-insider-feed/prices/prices.json";
   const q = new URLSearchParams(location.search);
-  const tickers = (q.get("t") || "").toUpperCase().split(",").map(s => s.trim()).filter(Boolean).slice(0, 12);
+  const HOME_TAPE = [["SPY", "S&P 500"], ["QQQ", "Nasdaq 100"], ["DIA", "Dow"], ["IWM", "Russell 2000"], ["NVDA", "Nvidia"], ["AAPL", "Apple"], ["MSFT", "Microsoft"], ["GOOGL", "Alphabet"], ["AMZN", "Amazon"], ["META", "Meta"], ["AVGO", "Broadcom"], ["TSLA", "Tesla"], ["SPCX", "SpaceX"], ["TSM", "TSMC"], ["PLTR", "Palantir"], ["MU", "Micron"], ["ORCL", "Oracle"], ["AMD", "AMD"], ["INTC", "Intel"], ["BRK.B", "Berkshire"], ["LLY", "Eli Lilly"], ["JPM", "JPMorgan"], ["V", "Visa"], ["MA", "Mastercard"], ["NFLX", "Netflix"], ["COST", "Costco"], ["WMT", "Walmart"], ["AXP", "American Express"], ["COF", "Capital One"], ["C", "Citigroup"], ["SCHW", "Schwab"], ["BAC", "Bank of America"], ["GS", "Goldman Sachs"], ["NBIS", "Nebius"], ["NU", "Nu Holdings"], ["RDDT", "Reddit"], ["BE", "Bloom Energy"], ["GEV", "GE Vernova"], ["RKLB", "Rocket Lab"], ["SOFI", "SoFi"], ["CRWD", "CrowdStrike"], ["PANW", "Palo Alto"], ["ADBE", "Adobe"], ["SHOP", "Shopify"], ["ASML", "ASML"], ["MRNA", "Moderna"], ["VRTX", "Vertex"], ["ISRG", "Intuitive Surgical"], ["SLS", "SELLAS"], ["JNJ", "Johnson & Johnson"], ["UNH", "UnitedHealth"], ["NKE", "Nike"], ["DIS", "Disney"], ["KO", "Coca-Cola"], ["CCL", "Carnival"], ["DAL", "Delta"], ["GME", "GameStop"], ["XOM", "Exxon Mobil"], ["CAT", "Caterpillar"], ["BA", "Boeing"]];
+  const isTape = q.get("layout") === "tape";
+  const labels = {};
+  let tickers = (q.get("t") || "").toUpperCase().split(",").map(s => s.trim()).filter(Boolean).slice(0, isTape ? 80 : 12);
+  if (isTape && !tickers.length) { HOME_TAPE.forEach(([t, n]) => labels[t] = n); tickers = HOME_TAPE.map(x => x[0]); }
   const title = q.get("title") || "";
   const layout = q.get("layout") || (tickers.length === 1 ? "line" : "table");
   const card = document.getElementById("card");
@@ -49,6 +65,16 @@ tr:first-child td{border-top:0}
     if (!rows.length) { card.innerHTML = '<div class="foot">Prices unavailable.</div>'; return; }
     const asof = day(d.date);
     const foot = `Prices as of ${esc(asof)} close`;
+
+    if (layout === "tape") {
+      const logo = t => `https://cdn.brandfetch.io/ticker/${encodeURIComponent(t)}/w/64/h/64/fallback/lettermark?c=1idKmJBnL4QXnimmkWT`;
+      const item = ({t, r, c}) => `<span class="ti"><img src="${logo(t)}" alt="" loading="lazy" onerror="this.remove()"><b>${esc(labels[t] || t)}</b><span class="tp">${money(r[0])}</span>${r[2] ? "" : change(c)}</span>`;
+      const run = rows.map(item).join("");
+      document.body.classList.add("tapemode");
+      card.className = "tape";
+      card.innerHTML = `<span class="asof">${esc(asof)} close</span><div class="track"><div class="belt" style="animation-duration:${Math.max(40, rows.length * 4)}s">${run}${run}</div></div>`;
+      return;
+    }
     if (layout === "line") {
       const {t, r, c} = rows[0];
       const stale = r[2] ? ` (${esc(day(r[2]))})` : "";
